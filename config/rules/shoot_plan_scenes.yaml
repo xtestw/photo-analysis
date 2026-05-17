@@ -1,0 +1,40 @@
+# 无参考片时目标 EV（相对基准，约 f/8 1/125 ISO100 = EV12）
+scenes:
+  portrait:
+    base_ev: 11.0
+    style_delta:
+      creamy: -0.5
+      cinematic: 0.0
+      film: -0.3
+  landscape:
+    base_ev: 13.0
+    style_delta:
+      vivid: 0.3
+      film: -0.2
+      minimalist: 0.0
+  night:
+    base_ev: 6.0
+    style_delta:
+      cityscape: 0.5
+      astro: -2.0
+  street:
+    base_ev: 11.5
+    style_delta:
+      film: -0.3
+      documentary: 0.0
+  food:
+    base_ev: 11.0
+    style_delta:
+      appetizing: 0.2
+      minimal: -0.2
+  macro:
+    base_ev: 12.0
+    style_delta:
+      detail: 0.0
+  sports:
+    base_ev: 13.0
+    style_delta:
+      freeze: 0.5
+  general:
+    base_ev: 12.0
+    style_delta: {}

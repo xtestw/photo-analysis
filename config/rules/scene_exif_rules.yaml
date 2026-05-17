@@ -1,0 +1,20 @@
+rules:
+  - name: portrait_mode
+    when:
+      scene_capture_type_contains: Portrait
+    scene: portrait
+    confidence: 0.95
+  - name: night_flash
+    when:
+      flash_fired: true
+      iso_gte: 1600
+    scene: night
+    confidence: 0.85
+  - name: sports_fast_shutter
+    when:
+      shutter_speed_lte: 0.001
+    scene: sports
+    confidence: 0.8
+default:
+  scene: null
+  confidence: 0.0

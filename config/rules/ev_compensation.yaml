@@ -1,0 +1,33 @@
+time_of_day:
+  morning: 0.0
+  midday: 0.3
+  afternoon: 0.0
+  golden_hour: -0.3
+  blue_hour: -0.5
+  night: 1.0
+
+lighting_override:
+  overcast: 0.7
+  cloudy: 0.5
+  sunny: 0.0
+  harsh_sun: 0.5
+  indoor_window: 0.3
+  shade: 0.4
+
+cloud_cover_ev:
+  - max: 0.3
+    delta: 0.0
+  - max: 0.6
+    delta: 0.5
+  - max: 1.0
+    delta: 0.8
+
+scene_min_shutter:
+  portrait: 0.008
+  landscape: 0.004
+  night: 0.033
+  street: 0.008
+  macro: 0.004
+  sports: 0.002
+  food: 0.008
+  general: 0.008

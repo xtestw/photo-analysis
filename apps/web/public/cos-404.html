@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>跳转中…</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      (function () {
+        var m = location.pathname.match(/^\/analyses\/([^/]+)\/?$/);
+        if (m) {
+          var q = new URLSearchParams(location.search);
+          q.set("id", m[1]);
+          location.replace("/analyses/?" + q.toString());
+          return;
+        }
+        location.replace("/");
+      })();
+    </script>
+  </head>
+  <body>
+    <p>正在跳转…</p>
+  </body>
+</html>

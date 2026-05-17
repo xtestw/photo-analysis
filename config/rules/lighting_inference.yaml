@@ -1,0 +1,32 @@
+scene_labels:
+  portrait: 人像
+  landscape: 风光
+  night: 夜景
+  street: 街拍
+  macro: 微距
+  sports: 运动
+  food: 美食
+  general: 通用
+
+brightness_labels:
+  under: 略欠曝
+  normal: 曝光正常
+  over: 略过曝
+
+contrast_labels:
+  low: 反差较低
+  normal: 反差适中
+  high: 反差偏高
+
+color_temp_labels:
+  cool: 冷调
+  neutral: 中性
+  warm: 暖调
+
+lighting_type_labels:
+  front: 顺光
+  side: 侧光
+  back: 逆光
+  diffused: 漫射光
+  night: 夜景人工光
+  unknown: 光线未明

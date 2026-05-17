@@ -1,0 +1,228 @@
+device_tiers:
+  - id: phone
+    label: 手机
+  - id: m43
+    label: M43
+  - id: aps_c
+    label: APS-C
+  - id: full_frame
+    label: 全画幅
+  - id: medium_format
+    label: 中画幅
+
+scenes:
+  portrait:
+    phone:
+      aperture: { min: 1.8, max: 2.4, unit: f }
+      shutter_speed: { min: 0.004, max: 0.02, unit: s }
+      iso: { min: 100, max: 800 }
+      tips: ["人像优先大光圈虚化", "快门建议高于 1/125s"]
+    m43:
+      aperture: { min: 1.4, max: 2.8, unit: f }
+      shutter_speed: { min: 0.004, max: 0.02, unit: s }
+      iso: { min: 100, max: 800 }
+      tips: ["M43 人像常用 f/1.4–f/2.8"]
+    aps_c:
+      aperture: { min: 1.4, max: 2.8, unit: f }
+      shutter_speed: { min: 0.004, max: 0.02, unit: s }
+      iso: { min: 100, max: 800 }
+      tips: ["APS-C 人像可尝试 f/1.8 附近"]
+    full_frame:
+      aperture: { min: 1.4, max: 2.8, unit: f }
+      shutter_speed: { min: 0.004, max: 0.02, unit: s }
+      iso: { min: 100, max: 400 }
+      tips: ["全画幅人像虚化可优先 f/1.8–f/2.8"]
+    medium_format:
+      aperture: { min: 2.0, max: 4.0, unit: f }
+      shutter_speed: { min: 0.004, max: 0.02, unit: s }
+      iso: { min: 100, max: 400 }
+      tips: ["中画幅景深较浅，光圈不必过大"]
+
+  landscape:
+    phone:
+      aperture: { min: 4.0, max: 11.0, unit: f }
+      shutter_speed: { min: 0.002, max: 0.008, unit: s }
+      iso: { min: 50, max: 400 }
+      tips: ["风光优先小光圈保证景深", "光线不足时使用三脚架"]
+    m43:
+      aperture: { min: 5.6, max: 11.0, unit: f }
+      shutter_speed: { min: 0.002, max: 0.008, unit: s }
+      iso: { min: 100, max: 400 }
+      tips: ["M43 风光常用 f/8 附近"]
+    aps_c:
+      aperture: { min: 5.6, max: 11.0, unit: f }
+      shutter_speed: { min: 0.002, max: 0.008, unit: s }
+      iso: { min: 100, max: 400 }
+      tips: ["APS-C 风光 f/8–f/11 画质较好"]
+    full_frame:
+      aperture: { min: 8.0, max: 16.0, unit: f }
+      shutter_speed: { min: 0.002, max: 0.008, unit: s }
+      iso: { min: 100, max: 200 }
+      tips: ["全画幅风光可尝试 f/11 获得最佳锐度"]
+    medium_format:
+      aperture: { min: 11.0, max: 22.0, unit: f }
+      shutter_speed: { min: 0.002, max: 0.02, unit: s }
+      iso: { min: 50, max: 200 }
+      tips: ["中画幅风光建议低 ISO 与三脚架"]
+
+  night:
+    phone:
+      aperture: { min: 1.8, max: 2.4, unit: f }
+      shutter_speed: { min: 0.02, max: 0.5, unit: s }
+      iso: { min: 800, max: 6400 }
+      tips: ["夜景手机可开夜景模式", "尽量保持机身稳定"]
+    m43:
+      aperture: { min: 1.4, max: 2.8, unit: f }
+      shutter_speed: { min: 0.02, max: 0.5, unit: s }
+      iso: { min: 800, max: 6400 }
+      tips: ["夜景开大光圈吸收更多光线"]
+    aps_c:
+      aperture: { min: 1.4, max: 2.8, unit: f }
+      shutter_speed: { min: 0.02, max: 0.5, unit: s }
+      iso: { min: 800, max: 6400 }
+      tips: ["APS-C 夜景 ISO 1600–3200 较常用"]
+    full_frame:
+      aperture: { min: 1.4, max: 2.8, unit: f }
+      shutter_speed: { min: 0.02, max: 1.0, unit: s }
+      iso: { min: 1600, max: 6400 }
+      tips: ["全画幅夜景可尝试 ISO 3200 左右"]
+    medium_format:
+      aperture: { min: 2.8, max: 5.6, unit: f }
+      shutter_speed: { min: 0.04, max: 2.0, unit: s }
+      iso: { min: 400, max: 3200 }
+      tips: ["中画幅夜景强烈建议三脚架"]
+
+  street:
+    phone:
+      aperture: { min: 1.8, max: 4.0, unit: f }
+      shutter_speed: { min: 0.002, max: 0.0125, unit: s }
+      iso: { min: 200, max: 3200 }
+      tips: ["街拍快门优先凝固瞬间", "ISO 可适度提高保证曝光"]
+    m43:
+      aperture: { min: 1.4, max: 5.6, unit: f }
+      shutter_speed: { min: 0.002, max: 0.0125, unit: s }
+      iso: { min: 200, max: 3200 }
+      tips: ["M43 街拍 f/2–f/4 较灵活"]
+    aps_c:
+      aperture: { min: 2.0, max: 5.6, unit: f }
+      shutter_speed: { min: 0.002, max: 0.0125, unit: s }
+      iso: { min: 200, max: 3200 }
+      tips: ["APS-C 街拍注意快门不低于 1/125s"]
+    full_frame:
+      aperture: { min: 2.8, max: 8.0, unit: f }
+      shutter_speed: { min: 0.002, max: 0.0125, unit: s }
+      iso: { min: 200, max: 6400 }
+      tips: ["全画幅街拍高感表现更好"]
+    medium_format:
+      aperture: { min: 4.0, max: 11.0, unit: f }
+      shutter_speed: { min: 0.004, max: 0.02, unit: s }
+      iso: { min: 100, max: 1600 }
+      tips: ["中画幅街拍快门与稳定更重要"]
+
+  macro:
+    phone:
+      aperture: { min: 2.4, max: 5.6, unit: f }
+      shutter_speed: { min: 0.002, max: 0.02, unit: s }
+      iso: { min: 100, max: 800 }
+      tips: ["微距景深极浅，对焦要准"]
+    m43:
+      aperture: { min: 2.8, max: 8.0, unit: f }
+      shutter_speed: { min: 0.002, max: 0.02, unit: s }
+      iso: { min: 100, max: 800 }
+      tips: ["微距可尝试 f/5.6–f/8 增加景深"]
+    aps_c:
+      aperture: { min: 2.8, max: 8.0, unit: f }
+      shutter_speed: { min: 0.002, max: 0.02, unit: s }
+      iso: { min: 100, max: 800 }
+      tips: ["APS-C 微距建议使用三脚架"]
+    full_frame:
+      aperture: { min: 5.6, max: 11.0, unit: f }
+      shutter_speed: { min: 0.002, max: 0.02, unit: s }
+      iso: { min: 100, max: 400 }
+      tips: ["全画幅微距 f/8 附近较常用"]
+    medium_format:
+      aperture: { min: 8.0, max: 16.0, unit: f }
+      shutter_speed: { min: 0.004, max: 0.05, unit: s }
+      iso: { min: 100, max: 400 }
+      tips: ["中画幅微距对稳定性要求更高"]
+
+  sports:
+    phone:
+      aperture: { min: 1.8, max: 2.8, unit: f }
+      shutter_speed: { min: 0.0005, max: 0.002, unit: s }
+      iso: { min: 400, max: 6400 }
+      tips: ["运动题材快门尽可能快", "可连续对焦模式"]
+    m43:
+      aperture: { min: 2.0, max: 4.0, unit: f }
+      shutter_speed: { min: 0.0005, max: 0.002, unit: s }
+      iso: { min: 400, max: 6400 }
+      tips: ["M43 运动 1/500s 起步"]
+    aps_c:
+      aperture: { min: 2.8, max: 5.6, unit: f }
+      shutter_speed: { min: 0.0005, max: 0.002, unit: s }
+      iso: { min: 400, max: 6400 }
+      tips: ["APS-C 运动优先保证快门"]
+    full_frame:
+      aperture: { min: 2.8, max: 5.6, unit: f }
+      shutter_speed: { min: 0.0005, max: 0.002, unit: s }
+      iso: { min: 400, max: 12800 }
+      tips: ["全画幅运动 ISO 可适当提高"]
+    medium_format:
+      aperture: { min: 4.0, max: 8.0, unit: f }
+      shutter_speed: { min: 0.001, max: 0.004, unit: s }
+      iso: { min: 400, max: 3200 }
+      tips: ["中画幅拍运动难度较高，光线要充足"]
+
+  food:
+    phone:
+      aperture: { min: 1.8, max: 3.5, unit: f }
+      shutter_speed: { min: 0.002, max: 0.02, unit: s }
+      iso: { min: 100, max: 1600 }
+      tips: ["美食靠近窗边光线更自然"]
+    m43:
+      aperture: { min: 1.4, max: 4.0, unit: f }
+      shutter_speed: { min: 0.002, max: 0.02, unit: s }
+      iso: { min: 100, max: 1600 }
+      tips: ["美食 f/2.8 左右虚化适中"]
+    aps_c:
+      aperture: { min: 2.0, max: 5.6, unit: f }
+      shutter_speed: { min: 0.002, max: 0.02, unit: s }
+      iso: { min: 100, max: 1600 }
+      tips: ["APS-C 美食注意白平衡"]
+    full_frame:
+      aperture: { min: 2.0, max: 5.6, unit: f }
+      shutter_speed: { min: 0.002, max: 0.02, unit: s }
+      iso: { min: 100, max: 800 }
+      tips: ["全画幅美食 f/4 较常用"]
+    medium_format:
+      aperture: { min: 4.0, max: 8.0, unit: f }
+      shutter_speed: { min: 0.004, max: 0.05, unit: s }
+      iso: { min: 100, max: 400 }
+      tips: ["中画幅美食建议静物布光"]
+
+  general:
+    phone:
+      aperture: { min: 1.8, max: 2.8, unit: f }
+      shutter_speed: { min: 0.002, max: 0.033, unit: s }
+      iso: { min: 100, max: 1600 }
+      tips: ["通用场景保持快门足够快"]
+    m43:
+      aperture: { min: 2.8, max: 5.6, unit: f }
+      shutter_speed: { min: 0.002, max: 0.033, unit: s }
+      iso: { min: 100, max: 1600 }
+      tips: ["M43 日常拍摄 f/2.8–f/5.6 较均衡"]
+    aps_c:
+      aperture: { min: 2.8, max: 5.6, unit: f }
+      shutter_speed: { min: 0.002, max: 0.033, unit: s }
+      iso: { min: 100, max: 1600 }
+      tips: ["APS-C 通用光圈 f/4 附近"]
+    full_frame:
+      aperture: { min: 2.8, max: 8.0, unit: f }
+      shutter_speed: { min: 0.002, max: 0.033, unit: s }
+      iso: { min: 100, max: 1600 }
+      tips: ["全画幅通用可尝试 f/4–f/8"]
+    medium_format:
+      aperture: { min: 4.0, max: 11.0, unit: f }
+      shutter_speed: { min: 0.002, max: 0.033, unit: s }
+      iso: { min: 100, max: 800 }
+      tips: ["中画幅建议偏低 ISO"]

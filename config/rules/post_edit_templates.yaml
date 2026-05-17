@@ -1,0 +1,240 @@
+templates:
+  portrait_cool:
+    match:
+      scenes: [portrait]
+      color_temp: [cool, neutral]
+    direction:
+      - 整体略提阴影，保持肤色自然
+      - 控制高光，维持冷调氛围
+      - 适度降低饱和度，突出主体
+    lightroom_mobile:
+      - panel: 基本
+        item: 曝光
+        delta: "-0.2"
+      - panel: 基本
+        item: 色温
+        delta: "-200"
+      - panel: 基本
+        item: 阴影
+        delta: "+18"
+    presets:
+      - id: cool_portrait
+        label: 冷调人像
+        raw_path:
+          - 调整白平衡至略冷
+          - 降低曝光 0.2–0.5 档，提亮阴影
+          - HSL 中降低背景饱和度
+        jpg_path:
+          - 降低曝光与色温
+          - 阴影 +15～25，高光 -10～20
+
+  portrait_warm:
+    match:
+      scenes: [portrait]
+      style_tags: [creamy]
+    direction:
+      - 保持肤色通透，避免过暖发脏
+      - 轻微提亮面部中间调
+      - 背景略降饱和以突出人物
+    lightroom_mobile:
+      - panel: 基本
+        item: 色温
+        delta: "+150"
+      - panel: 基本
+        item: 阴影
+        delta: "+12"
+    presets:
+      - id: creamy_portrait
+        label: 奶油人像
+        raw_path:
+          - 白平衡略暖，曝光以肤色为准
+          - 曲线：提亮阴影区，压制高光溢出
+          - HSL 降低背景饱和度 10–20
+        jpg_path:
+          - 色温 +100～200，阴影 +10～20
+          - 鲜艳度略降，清晰度适度
+
+  portrait_cinematic:
+    match:
+      scenes: [portrait]
+      style_tags: [cinematic]
+    direction:
+      - 压低环境亮度，突出主体轮廓光
+      - 加强对比但保留暗部细节
+      - 整体略偏青绿或冷灰（按参考）
+    lightroom_mobile:
+      - panel: 基本
+        item: 对比度
+        delta: "+15"
+      - panel: 基本
+        item: 黑色色阶
+        delta: "+8"
+    presets:
+      - id: cinematic_portrait
+        label: 电影感人像
+        raw_path:
+          - 压暗环境，局部提亮面部
+          - 分离色调：阴影偏青，高光偏暖
+        jpg_path:
+          - 对比度 +10～20，黑色色阶 +5～10
+          - 阴影色偏青，高光色偏琥珀
+
+  landscape_vivid:
+    match:
+      scenes: [landscape]
+      style_tags: [vivid]
+    direction:
+      - 加强前景与天空层次
+      - 适度提升整体对比，避免高光溢出
+    lightroom_mobile:
+      - panel: 基本
+        item: 对比度
+        delta: "+10"
+      - panel: 基本
+        item: 鲜艳度
+        delta: "+12"
+    presets:
+      - id: vivid_landscape
+        label: 通透风光
+        raw_path:
+          - 微调对比与去雾
+          - 渐变滤镜压暗天空（如需要）
+        jpg_path:
+          - 对比度 +10～15，鲜艳度 +10
+
+  landscape_film:
+    match:
+      scenes: [landscape]
+      style_tags: [film]
+    direction:
+      - 略降对比，提升中间调
+      - 高光柔和，暗部略提
+      - 整体偏胶片灰绿或褐色调
+    lightroom_mobile:
+      - panel: 基本
+        item: 对比度
+        delta: "-8"
+      - panel: 基本
+        item: 阴影
+        delta: "+10"
+    presets:
+      - id: film_landscape
+        label: 胶片风光
+        raw_path:
+          - 降低对比，曲线提亮阴影
+          - 分离色调：阴影绿，高光黄
+        jpg_path:
+          - 对比度 -5～10，阴影 +8～15
+          - 褪色感：黑色色阶 +5
+
+  night_city:
+    match:
+      scenes: [night]
+      style_tags: [cityscape]
+    direction:
+      - 保留霓虹与路灯层次，避免死黑
+      - 控制高光溢出
+      - 可略提阴影可见细节
+    lightroom_mobile:
+      - panel: 基本
+        item: 阴影
+        delta: "+20"
+      - panel: 基本
+        item: 高光
+        delta: "-15"
+    presets:
+      - id: city_night
+        label: 城市夜景
+        raw_path:
+          - 提高 ISO 前提下控制噪点
+          - 局部压高光，提亮建筑暗部
+        jpg_path:
+          - 阴影 +15～25，高光 -10～20
+          - 降噪后适度锐化建筑边缘
+
+  night_astro:
+    match:
+      scenes: [night]
+      style_tags: [astro]
+    direction:
+      - 保持天空纯黑或深灰，突出星点
+      - 地景可微弱补光或剪影
+      - 白平衡偏冷，避免光害橙红
+    lightroom_mobile:
+      - panel: 基本
+        item: 色温
+        delta: "-300"
+    presets:
+      - id: astro
+        label: 星空
+        raw_path:
+          - 堆栈降噪后微调白平衡
+          - 提升自然饱和度仅针对星点（可选）
+        jpg_path:
+          - 色温偏冷，对比度 +5～10
+          - 黑色色阶确保天空够深
+
+  street_film:
+    match:
+      scenes: [street]
+      style_tags: [film, documentary]
+    direction:
+      - 保留现场光比，不刻意 HDR
+      - 中间调为主，黑白也可考虑
+      - 色彩略褪色，突出瞬间
+    lightroom_mobile:
+      - panel: 基本
+        item: 对比度
+        delta: "+5"
+    presets:
+      - id: street_documentary
+        label: 纪实街拍
+        raw_path:
+          - 曝光以主体面部或关键元素为准
+          - 轻微颗粒增加质感
+        jpg_path:
+          - 对比度 +5～10，黑色色阶 +3
+          - 可选转黑白后微调曲线
+
+  food_warm:
+    match:
+      scenes: [food]
+    direction:
+      - 提高食欲感：略暖、略亮
+      - 加强主体锐度与质感
+      - 背景简洁，避免杂色
+    lightroom_mobile:
+      - panel: 基本
+        item: 色温
+        delta: "+120"
+      - panel: 基本
+        item: 鲜艳度
+        delta: "+8"
+    presets:
+      - id: food_appetizing
+        label: 食欲暖调
+        raw_path:
+          - 侧光或柔光突出质感
+          - 白平衡略暖，局部锐化主体
+        jpg_path:
+          - 色温 +80～150，鲜艳度 +5～10
+          - 清晰度 +10 左右（勿过度）
+
+  default:
+    id: default
+    match:
+      scenes: [general, street, food, macro, sports, night]
+    direction:
+      - 以直方图为准微调曝光
+      - 保持参考或目标场景的明暗关系
+    lightroom_mobile:
+      - panel: 基本
+        item: 曝光
+        delta: "±0.3"
+    presets:
+      - id: neutral
+        label: 自然还原
+        raw_path:
+          - 仅做基础曝光与白平衡校正
+        jpg_path:
+          - 微调曝光与色温即可
